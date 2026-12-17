@@ -1,0 +1,45 @@
+# Ch. 2: Configuration Space
+
+**Status:** first pass
+**Dates read:** 2026-12-17
+**Book sections:** 2.1 to 2.8
+
+## 1. What problem does this chapter solve?
+(One or two sentences, in your own words.)
+
+## 2. Key questions and answers
+**Q: X**
+A: ...
+
+**Q: X**
+A: ...
+
+**Q: X**
+A: ...
+
+(Aim for 5 to 8 questions. Write the question first, then answer from memory.)
+
+## 3. Key equations
+| Equation | Plain-English meaning | When to use it |
+|---|---|---|
+| ... | ... | ... |
+
+## 4. How does this apply to my 2-link arm?
+(Write the actual quantities for your arm. For example, give the
+forward kinematics with your link lengths, or note a limitation.)
+Code: `/sim/fk.py`
+
+## 5. What did I get wrong or find confusing?
+(Mistakes from exercises, misconceptions you fixed, and why.)
+
+## 6. Open questions
+- [ ] Unresolved question
+- [x] Resolved question (add the answer or link)
+
+## 7. Connections
+(Links to earlier chapters, to papers such as the Cheetah actuator
+paper, and to your backdrivability goals.)
+
+## 8. Review prompts
+(Three to five questions to quiz yourself on in a week. Reuse the
+hardest ones from section 2.)
