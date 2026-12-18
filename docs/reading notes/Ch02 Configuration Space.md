@@ -24,7 +24,7 @@ A: ...
 ## 3. Key equations
 | Equation | Plain-English meaning | When to use it |
 |---|---|---|
-| ... | ... | ... |
+| degrees of freedom = (sum of freedoms of the body) - (number of independent constraints) | N/A | Calculating degrees of freedom for a robot with rigid body |
 
 ## 4. How does this apply to my 2-link arm?
 (Write the actual quantities for your arm. For example, give the
