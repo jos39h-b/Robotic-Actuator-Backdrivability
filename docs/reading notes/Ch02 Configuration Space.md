@@ -1,15 +1,17 @@
 # Ch. 2: Configuration Space
 
 **Status:** first pass
-**Dates read:** 2026-12-17
+**Dates read:** 2026-12-17, 2026-12-18
 **Book sections:** 2.1 to 2.8
 
 ## 1. What problem does this chapter solve?
 (One or two sentences, in your own words.)
 
 ## 2. Key questions and answers
-**Q: X**
-A: ...
+**Q: How many degrees of freedom does a spatial rigid body and a planar rigid body have and why?**
+A: A spatial rigid body has six degrees of freedom because point A has 3 position parameters, point B 
+has 2 relative angles, a point C is a parametrized angle for sphere A and sphere B intersection. A planar 
+rigid body has 3 degrees of freedom because of point A positional parameters and point B angle (from x-axis).
 
 **Q: X**
 A: ...
@@ -35,6 +37,7 @@ Code: `/sim/fk.py`
 ## 6. Open questions
 - [ ] Unresolved question
 - [x] Resolved question (add the answer or link)
+- [ ] How does a 3D rigid body always having 6 degrees of freedom affect the mathematics?
 
 ## 7. Connections
 (Links to earlier chapters, to papers such as the Cheetah actuator
