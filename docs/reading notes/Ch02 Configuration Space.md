@@ -14,7 +14,7 @@ A: A spatial rigid body has six degrees of freedom because point A has 3 positio
 has 2 relative angles, a point C is a parametrized angle for sphere A and sphere B intersection. A planar 
 rigid body has 3 degrees of freedom because of point A positional parameters and point B angle (from x-axis).
 
-**Q: What type of joints can be used to connect two joints and what are their degrees of freedom?**
+**Q: What type of joints can be used to connect two links and what are their degrees of freedom?**
 
 A: Technically all 6 given joint types can be used on the two-link robot arm. **Revolute joint** has 1 DoF and constraints
 to 1 rotational axis. **Prismatic joint** has 1 DoF and constraints to one translational axis. **Helical joints** have 1 
@@ -32,6 +32,7 @@ A: ...
 | Equation | Plain-English meaning | When to use it |
 |---|---|---|
 | degrees of freedom = (sum of freedoms of the body) - (number of independent constraints) | N/A | Calculating degrees of freedom for a robot with rigid body |
+| $$dof = m(N-1-J)+ \sum_{i=1}^{J} f_{i}$$ | m = num. of DoF for the rigid body, N = num. of links, J = num. of joints, *i* = joint indicator, and $$f_{i}$$ = provided freedom of the *i*th joint | Used to calculate the DoF of a robot with links and joints when all joint constraints are independent. |
 
 ## 4. How does this apply to my 2-link arm?
 (Write the actual quantities for your arm. For example, give the
