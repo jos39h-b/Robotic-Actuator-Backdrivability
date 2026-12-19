@@ -1,4 +1,4 @@
-12-17-2026: Perplexity 
+**12-17-2026: Perplexity**
 - Asked for project timeline for creating a robotic arm used for mathematical 
 and physical analysis of actuator backdrivability. 
 - Asked for scientific literature to help assist with project focus and understanding
@@ -11,3 +11,6 @@ literature.
 - Used reading log and AI log concept.
 - Note: all synthesized information and analysis is of my own. I am looking guide my notes and research to the template
 and not allow AI to take away from my own learning.
+
+**12-18-2026: Perplexity**
+- Asked about clarification on why helical joints only has one degree of freedom.
