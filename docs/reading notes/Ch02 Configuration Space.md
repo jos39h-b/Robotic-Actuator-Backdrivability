@@ -1,7 +1,7 @@
 # Ch. 2: Configuration Space
 
 **Status:** first pass, pre-build
-**Dates read:** 2026-12-17, 2026-12-18
+**Dates read:** 2026-12-17, 2026-12-18, 2026-12-19
 **Book sections:** 2.1 to 2.8
 
 ## 1. What problem does this chapter solve?
@@ -9,12 +9,19 @@
 
 ## 2. Key questions and answers
 **Q: How many degrees of freedom does a spatial rigid body and a planar rigid body have and why?**
+
 A: A spatial rigid body has six degrees of freedom because point A has 3 position parameters, point B 
 has 2 relative angles, a point C is a parametrized angle for sphere A and sphere B intersection. A planar 
 rigid body has 3 degrees of freedom because of point A positional parameters and point B angle (from x-axis).
 
 **Q: What type of joints can be used to connect two joints and what are their degrees of freedom?**
-A: ...
+
+A: Technically all 6 given joint types can be used on the two-link robot arm. **Revolute joint** has 1 DoF and constraints
+to 1 rotational axis. **Prismatic joint** has 1 DoF and constraints to one translational axis. **Helical joints** have 1 
+DoF and constraints to one dependent rotational and translational path. **Cylindrical joints** have 2 DoF, can only be 
+considered spatially, and translates over one axis and rotates about one axis. **Universal joints** have 2 DoF, can only be 
+considered spatially, and moves along two rotational axes. **Spherical joints** have 3 DoF, can only be considered 
+spacially, and rotates about three axes. 
 
 **Q: X**
 A: ...
