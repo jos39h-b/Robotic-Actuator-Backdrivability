@@ -33,8 +33,8 @@ Code: `/sim/fk.py`
 
 ## 5. What did I get wrong or find confusing?
 (Mistakes from exercises, misconceptions you fixed, and why.)
-- I am confused about why a helical joint is only only degree of freedom and
-  not two since there is a angular change and a translational change.
+- I am confused about why a helical joint is only one degree of freedom and
+  not two since there is a angular change and a translational change. 
 
 ## 6. Open questions
 - [ ] Unresolved question
