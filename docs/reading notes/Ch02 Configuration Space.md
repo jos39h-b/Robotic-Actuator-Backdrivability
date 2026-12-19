@@ -39,6 +39,8 @@ A: ...
 forward kinematics with your link lengths, or note a limitation.)
 Code: `/sim/fk.py`
 
+- If the project scope is to purely analyze the backdrivability of an actuator, a single revolute joint should be used to isolate the motion to a single degree of rotational freedom.
+
 ## 5. What did I get wrong or find confusing?
 (Mistakes from exercises, misconceptions you fixed, and why.)
 - I am confused about why a helical joint is only one degree of freedom and
@@ -48,10 +50,12 @@ Code: `/sim/fk.py`
 - [ ] Unresolved question
 - [x] Resolved question (add the answer or link)
 - [ ] How does a 3D rigid body always having 6 degrees of freedom affect the mathematics?
+- [ ] How is the degrees of freedom calculated if the joint constraints are not independent?
 
 ## 7. Connections
 (Links to earlier chapters, to papers such as the Cheetah actuator
 paper, and to your backdrivability goals.)
+- 
 
 ## 8. Review prompts
 (Three to five questions to quiz yourself on in a week. Reuse the
