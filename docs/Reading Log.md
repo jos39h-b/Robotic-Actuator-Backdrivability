@@ -1,1 +1,3 @@
 2026-12-17: Ch.2 section 2.0 - understood that Chapter 2 will talk about how dimensional analysis pertain to rigid body mathematics.
+2026-12-18: Ch.2 section 2.1-2.2.1 - learned about planar and spatial rigid bodies and how degrees of freedom is derived. 
+Also explored different joint types and how the degrees of freedom change as possible motions are contrained.
