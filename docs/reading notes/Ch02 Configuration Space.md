@@ -1,6 +1,6 @@
 # Ch. 2: Configuration Space
 
-**Status:** first pass
+**Status:** first pass, pre-build
 **Dates read:** 2026-12-17, 2026-12-18
 **Book sections:** 2.1 to 2.8
 
@@ -13,7 +13,7 @@ A: A spatial rigid body has six degrees of freedom because point A has 3 positio
 has 2 relative angles, a point C is a parametrized angle for sphere A and sphere B intersection. A planar 
 rigid body has 3 degrees of freedom because of point A positional parameters and point B angle (from x-axis).
 
-**Q: X**
+**Q: What type of joints can be used to connect two joints and what are their degrees of freedom?**
 A: ...
 
 **Q: X**
@@ -33,6 +33,8 @@ Code: `/sim/fk.py`
 
 ## 5. What did I get wrong or find confusing?
 (Mistakes from exercises, misconceptions you fixed, and why.)
+- I am confused about why a helical joint is only only degree of freedom and
+  not two since there is a angular change and a translational change.
 
 ## 6. Open questions
 - [ ] Unresolved question
