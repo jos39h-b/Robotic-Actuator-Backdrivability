@@ -44,7 +44,9 @@ Code: `/sim/fk.py`
 ## 5. What did I get wrong or find confusing?
 (Mistakes from exercises, misconceptions you fixed, and why.)
 - I am confused about why a helical joint is only one degree of freedom and
-  not two since there is a angular change and a translational change. 
+  not two since there is a angular change and a translational change.
+- I found example 2.4 hard to understand the difference between the dof difference
+  of the open Rk system and the 5 link closed system.
 
 ## 6. Open questions
 - [ ] Unresolved question
