@@ -23,7 +23,7 @@ considered spatially, and translates over one axis and rotates about one axis. *
 considered spatially, and moves along two rotational axes. **Spherical joints** have 3 DoF, can only be considered 
 spacially, and rotates about three axes. 
 
-**Q: X**
+**Q: How would you calculate the degrees of freedom of a robot arm with four links (including the ground) with two revolute joints and one prismatic joint?**
 A: ...
 
 (Aim for 5 to 8 questions. Write the question first, then answer from memory.)
