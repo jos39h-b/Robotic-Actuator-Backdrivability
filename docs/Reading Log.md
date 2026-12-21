@@ -2,3 +2,6 @@
 
 **2026-12-18: Ch.2 section 2.1-2.2.1** - learned about planar and spatial rigid bodies and how degrees of freedom is derived. 
 Also explored different joint types and how the degrees of freedom change as possible motions are contrained.
+
+**2026-12-19: Ch.2 section 2.2.2** - introduction to Grubler´s formula and took extended time understanding to formula and connecting 
+it to previous days. 
