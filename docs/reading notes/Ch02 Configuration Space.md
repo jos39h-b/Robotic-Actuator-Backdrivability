@@ -1,7 +1,7 @@
 # Ch. 2: Configuration Space
 
 **Status:** first pass, pre-build
-**Dates read:** 2026-12-17, 2026-12-18, 2026-12-19
+**Dates read:** 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-21, 2026-12-22
 **Book sections:** 2.1 to 2.8
 
 ## 1. What problem does this chapter solve?
@@ -25,7 +25,7 @@ spacially, and rotates about three axes.
 
 **Q: How would you calculate the degrees of freedom of a robot arm with four links (including the ground) with two revolute joints and one prismatic joint?**
 
-A: ...
+A: Since the number of joints (N = 4) and number of joints (J = 3) are known, the Grubler formula can be used to find the degrees of freedom. Since both revolute and prismatic joints only have one joint DoF, $$f_i$$ = 1. The answer comes out to be: DoF = 3.
 
 **Q: What are redundant constraints and singularities and how does it affect the DoF of a robot?**
 
