@@ -24,7 +24,12 @@ considered spatially, and moves along two rotational axes. **Spherical joints** 
 spacially, and rotates about three axes. 
 
 **Q: How would you calculate the degrees of freedom of a robot arm with four links (including the ground) with two revolute joints and one prismatic joint?**
+
 A: ...
+
+**Q: What are redundant constraints and singularities and how does it affect the DoF of a robot?**
+
+A: 
 
 (Aim for 5 to 8 questions. Write the question first, then answer from memory.)
 
@@ -46,7 +51,8 @@ Code: `/sim/fk.py`
 - I am confused about why a helical joint is only one degree of freedom and
   not two since there is a angular change and a translational change.
 - I found example 2.4 hard to understand the difference between the dof difference
-  of the open Rk system and the 5 link closed system.
+  of the open Rk system and the 5 link closed system. NTS: it may be easier to think of
+  DoF as the number of independent motion paths.
 
 ## 6. Open questions
 - [ ] Unresolved question
