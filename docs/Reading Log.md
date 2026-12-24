@@ -6,7 +6,10 @@ Also explored different joint types and how the degrees of freedom change as pos
 **2026-12-19: Ch.2 section 2.2.2** - introduction to Grubler´s formula and took extended time understanding to formula and connecting 
 it to previous days. 
 
-**2026-12-21: Ch.2 section 2.2.2 example 2.4-2.7** - understanding the special cases of the Grubler formula, when when it doesn’t apply.
+**2026-12-21: Ch.2 section 2.2.2 examples 2.4-2.7** - understanding the special cases of the Grubler formula, when when it doesn’t apply.
 learned redundant constraints and singularities.
 
 **2026-12-22: Ch.2 Section 2.2.2** - answered unresolved question on the reading document. (at the airport)
+
+**2026-12-23: Ch.2 Section 2.2.2 Examples 2.7-2.8 & Section 2.3.1** - Learned about Delta Robots and the Stewart-Gough
+platform; also started learning about configuration space topology.
