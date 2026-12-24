@@ -14,3 +14,8 @@ and not allow AI to take away from my own learning.
 
 **12-18-2026: Perplexity**
 - Asked about clarification on why helical joints only has one degree of freedom.
+
+**12-21-2026: Perplexity**
+- Asked for clarification about why the kR planar arm has k DoF.
+- Asked about the difference between the kR arm and the 5 link closed arm.
+- 
