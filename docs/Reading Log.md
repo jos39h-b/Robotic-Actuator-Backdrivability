@@ -8,3 +8,5 @@ it to previous days.
 
 **2026-12-21: Ch.2 section 2.2.2 example 2.4-2.7** - understanding the special cases of the Grubler formula, when when it doesn’t apply.
 learned redundant constraints and singularities.
+
+**2026-12-22: Ch.2 Section 2.2.2** - answered unresolved question on the reading document. (at the airport)
