@@ -17,5 +17,8 @@ and not allow AI to take away from my own learning.
 
 **12-21-2026: Perplexity**
 - Asked for clarification about why the kR planar arm has k DoF.
-- Asked about the difference between the kR arm and the 5 link closed arm.
-- 
+- Asked about the difference between the kR arm and the 5-link closed arm.
+
+**12-24-2026: Perplexity**
+- Asked for clarification on coordinate topology relation to motion space
+- Asked for clarification on what the g-equation introduces to the closed-loop equation
