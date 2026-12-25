@@ -43,7 +43,7 @@ A:
 |---|---|---|
 | degrees of freedom = (sum of freedoms of the body) - (number of independent constraints) | N/A | Calculating degrees of freedom for a robot with a rigid body |
 | $$dof = m(N-1-J)+ \sum_{i=1}^{J} f_{i}$$ | m = num. of DoF for the rigid body, N = num. of links, J = num. of joints, *i* = joint indicator, and $$f_{i}$$ = provided freedom of the *i*th joint | Used to calculate the DoF of a robot with links and joints when all joint constraints are independent. |
-|$$L_1cos\theta_1 + L_2cos(\theta_1 + \theta_2) + ... + L_4cos(\theta_1 + ... +\theta_4) = 0$$ $$L_1sin\theta_1 + L_2sin(\theta_1 + \theta_2) + ... + L_4sin(\theta_1 + ... +\theta_4) = 0$$ $$\theta_1 + \theta_2 + \theta_3 + \theta_4 -s\pi$$| $$L_i$$ is the corresponding link and $$\theta_i$$ is the corresponding angle that the link is attached to | The equation describes the dependency of joint angles in a closed loop |
+|$$L_1cos\theta_1 + L_2cos(\theta_1 + \theta_2) + ... + L_4cos(\theta_1 + ... +\theta_4) = 0$$ $$L_1sin\theta_1 + L_2sin(\theta_1 + \theta_2) + ... + L_4sin(\theta_1 + ... +\theta_4) = 0$$ $$\theta_1 + \theta_2 + \theta_3 + \theta_4 -2\pi$$| $$L_i$$ is the corresponding link and $$\theta_i$$ is the corresponding angle that the link is attached to | The equation describes the dependency of joint angles in a closed loop |
 
 ## 4. How does this apply to my 2-link arm?
 (Write the actual quantities for your arm. For example, give the
