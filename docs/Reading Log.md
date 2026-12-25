@@ -13,3 +13,7 @@ learned redundant constraints and singularities.
 
 **2026-12-23: Ch.2 Section 2.2.2 Examples 2.7-2.8 & Section 2.3.1** - Learned about Delta Robots and the Stewart-Gough
 platform; also started learning about configuration space topology.
+
+**2026-12-24: Ch.2 Section 2.3.2 and Section 2.4** - Learned about topology configuration space representation and the
+difference between explicit representation of atlases and implicit representation. Introduced to constraints, especially 
+closed-loop equation representation.
