@@ -38,8 +38,9 @@ use in Grubler's formula.
 **Q: What are the three topologically distinct one-dimensional spaces and how are they represented?**
 
 A: The first topologically distinct one-dimensional  space is $$S^1$$, and this is the shape of a "sphere". The second is
-the Euclidean space, which is written as $$E^1$$ but is written as $$R^1$$ because values are usually represented with real
-numbers. The final is a bound of the Euclidean space, a line with a fixed bound, and can be written as $$[a,b]\RSU R^1$$.
+the Euclidean space, which is written as $$\mathbb{E}^1$$ but is written as $$\mathbb{R}^1$$ because values are usually
+represented with real numbers. The final is a bounded subset of the Euclidean space, a line with a fixed bound, and can be
+written as $$[a,b]\epsilon\mathbb{R}^1$$.
 
 (Aim for 5 to 8 questions. Write the question first, then answer from memory.)
 
