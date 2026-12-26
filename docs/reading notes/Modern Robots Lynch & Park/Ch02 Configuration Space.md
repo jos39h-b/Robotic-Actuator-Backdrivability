@@ -42,6 +42,16 @@ the Euclidean space, which is written as $$\mathbb{E}^1$$ but is written as $$\m
 represented with real numbers. The final is a bounded subset of the Euclidean space, a line with a fixed bound, and can be
 written as $$[a,b]\epsilon\mathbb{R}^1$$.
 
+**Q: What is the difference between configuration contraints and velocity constraints and what does it mean for the C-Space
+of the robot?**
+
+A:
+
+**Q: What is the difference between the task space and workspace and how are they related to the robot's structure and its
+task?**
+
+A: 
+
 (Aim for 5 to 8 questions. Write the question first, then answer from memory.)
 
 ## 3. Key equations
@@ -50,6 +60,7 @@ written as $$[a,b]\epsilon\mathbb{R}^1$$.
 | degrees of freedom = (sum of freedoms of the body) - (number of independent constraints) | N/A | Calculating degrees of freedom for a robot with a rigid body |
 | $$dof = m(N-1-J)+ \sum_{i=1}^{J} f_{i}$$ | m = num. of DoF for the rigid body, N = num. of links, J = num. of joints, *i* = joint indicator, and $$f_{i}$$ = provided freedom of the *i*th joint | Used to calculate the DoF of a robot with links and joints when all joint constraints are independent. |
 |$$L_1cos\theta_1 + L_2cos(\theta_1 + \theta_2) + ... + L_4cos(\theta_1 + ... +\theta_4) = 0$$ $$L_1sin\theta_1 + L_2sin(\theta_1 + \theta_2) + ... + L_4sin(\theta_1 + ... +\theta_4) = 0$$ $$\theta_1 + \theta_2 + \theta_3 + \theta_4 -2\pi$$| $$L_i$$ is the corresponding link and $$\theta_i$$ is the corresponding angle that the link is attached to | The equation describes the dependency of joint angles in a closed loop |
+| $$A(\theta)\dot{\theta} = 0$$ | Pfaffian Constraints; $$g(\theta)$$ is the "integral" of $$A(\theta}$$ | The velocity constraints that they imply can be integrated to give equivalent configuration constraints |
 
 ## 4. How does this apply to my 2-link arm?
 (Write the actual quantities for your arm. For example, give the
@@ -64,7 +75,9 @@ Code: `/sim/fk.py`
 - I found example 2.4 hard to understand: the difference between the dof of the open Rk system and the 5-link closed system. NTS: it
   may be easier to think of DoF as the number of independent motion paths.
 - I still find topological equivalences hard to understand and am curious about how topological equivalence contributes to a robot's motion.
-- Found the loop closure equations and the implicit representation of closed loop hard to understand initially.
+- Found the loop closure equations and the implicit representation of closed loops hard to understand initially.
+- Found the holonomic constraints and the non-holonomic constraints hard to differentiate and conceptualize.
+- Need more help understanding the Pfaffian constraints and how they relate to holonomic and non-holonomic constraints
 
 ## 6. Open questions
 - [ ] Unresolved question
