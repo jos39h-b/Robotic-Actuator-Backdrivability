@@ -1,7 +1,7 @@
 # Ch. 2: Configuration Space
 
 **Status:** first pass, pre-build
-**Dates read:** 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-21, 2026-12-22, 2026-12-23, 2026-24-24
+**Dates read:** 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24. 2026-12-26
 **Book sections:** 2.1 to 2.8
 
 ## 1. What problem does this chapter solve?
@@ -29,12 +29,17 @@ A: Since the number of links (N = 4) and the number of joints (J = 3) are known,
 
 **Q: What are redundant constraints and singularities and how does it affect the DoF of a robot?**
 
-A: Redundant constraints and singularities are situations when Grubler's formula does not accurately illustrate the degrees of freedom. When there are two parallel links, and thus the joints provide the same constraint on the range of motion, one joint becomes redundant. Then, with a joint that overlaps another because of a specific 
-geometric orientation, the two joints act as one joint, which is called a singularity. These both change what numbers to use in Grubler's formula. 
+A: Redundant constraints and singularities are situations when Grubler's formula does not accurately illustrate the degrees
+of freedom. When there are two parallel links, and thus the joints provide the same constraint on the range of motion, one
+joint becomes redundant. Then, with a joint that overlaps another because of a specific 
+geometric orientation, the two joints act as one joint, which is called a singularity. These both change what numbers to
+use in Grubler's formula. 
 
 **Q: What are the three topologically distinct one-dimensional spaces and how are they represented?**
 
-A: 
+A: The first topologically distinct one-dimensional  space is $$S^1$$, and this is the shape of a "sphere". The second is
+the Euclidean space, which is written as $$E^1$$ but is written as $$R^1$$ because values are usually represented with real
+numbers. The final is a bound of the Euclidean space, a line with a fixed bound, and can be written as $$[a,b]\RSU R^1$$.
 
 (Aim for 5 to 8 questions. Write the question first, then answer from memory.)
 
