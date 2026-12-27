@@ -17,3 +17,7 @@ platform; also started learning about configuration space topology.
 **2026-12-24: Ch.2 Section 2.3.2 and Section 2.4** - Learned about topology configuration space representation and the
 difference between explicit representation of atlases and implicit representation. Introduced to constraints, especially 
 closed-loop equation representation.
+
+**2026-12-26: Ch.2 Section 2.4-2.5** - Delve deeper into configuration and velocity constraints, getting a better idea of
+what it means but with a high learning curve. Introduced to task spaces and workspaces. Used a YouTube video (Northwestern
+Robotics: Modern Robotics, Chapter 2.4...) for clarification on the mathematical aspect of the constraints. 
